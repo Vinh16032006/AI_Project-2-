@@ -1,9 +1,3 @@
-"""Trạng thái game và khung engine cho dự án Griductive (AI - Project 2).
-
-Engine đóng vai trò là nguồn chân lý duy nhất cho luật chơi, quản lý đáp án ẩn,
-manh mối chưa lật, kiểm tra suy diễn logic không đoán mò (no-guess deduction)
-và cung cấp mô hình trạng thái thống nhất cho UI, Encoder và Agent.
-"""
 from __future__ import annotations
 
 import copy

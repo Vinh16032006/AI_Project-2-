@@ -1,14 +1,3 @@
-"""Giao diện và thuật toán giải SAT theo DPLL (Davis-Putnam-Logemann-Loveland).
-
-Mô-đun này cung cấp:
-1. Unit propagation (lan truyền đơn vị) và Conflict detection (phát hiện xung đột sớm).
-2. Deterministic variable selection (chọn biến tất định, tie-breaking nhất quán).
-3. Recursive branching và backtracking (phân nhánh đệ quy và quay lui).
-4. Returning complete assignment hoặc UNSAT.
-5. Ghi nhận số liệu: decisions, propagations, backtracks, runtime.
-6. Hỗ trợ assumptions (phục vụ trực tiếp cho suy diễn logic KB |= alpha).
-7. Tùy chọn Pure Literal Elimination.
-"""
 from __future__ import annotations
 
 import time
@@ -91,12 +80,6 @@ class DPLLSolver:
     def _propagate(
         self, clauses: List[List[int]], assignment: Assignment
     ) -> Tuple[bool, Assignment]:
-        """Lan truyền đơn vị (Unit Propagation) liên tục cho đến điểm bất động.
-
-        Trả về:
-            (is_conflict, new_assignment)
-            is_conflict là True nếu phát hiện mâu thuẫn (mệnh đề rỗng hoặc gán xung đột).
-        """
         curr_assignment = dict(assignment)
 
         while True:
@@ -174,11 +157,6 @@ class DPLLSolver:
     def _select_variable(
         self, clauses: List[List[int]], assignment: Assignment
     ) -> Tuple[Optional[int], bool]:
-        """Chọn biến phân nhánh tất định theo trọng số tần số xuất hiện (DLCS).
-
-        Tie-breaking: Ưu tiên biến có ID nhỏ nhất.
-        Polarity: Gán True nếu số lần xuất hiện dương >= âm, ngược lại False.
-        """
         pos_counts: Dict[int, int] = {}
         neg_counts: Dict[int, int] = {}
 

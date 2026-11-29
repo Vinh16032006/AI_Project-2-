@@ -10,24 +10,24 @@ try:
 except Exception: 
     STATUS_CRIMINAL, STATUS_INNOCENT, STATUS_UNKNOWN = "CRIMINAL", "INNOCENT", "UNKNOWN"
 
-BG = "#F3EDE2"          # nền cửa sổ
-SURFACE = "#FCF9F3"     # nền panel / thẻ chưa lật
-SURFACE_HI = "#EAE1D4"  # nền nổi hơn (hover, thẻ con trong panel)
-BORDER = "#302A26"      # viền nâu đen
+BG = "#F3EDE2"          
+SURFACE = "#FCF9F3"     
+SURFACE_HI = "#EAE1D4"  
+BORDER = "#302A26"     
 
-TEXT = "#302B28"        # chữ chính
-MUTED = "#766E67"       # chữ phụ
-DIM = "#524C47"         # chữ mờ
-INK = "#302B28"         # chữ tối đặt trên nền màu sáng
+TEXT = "#302B28"        
+MUTED = "#766E67"     
+DIM = "#524C47"         
+INK = "#302B28"         
 
-ACCENT = "#FCB500"      # vùng được manh mối nhắc tới (clue region)
-HINT = "#D49A2A"        # gợi ý
+ACCENT = "#FCB500"      
+HINT = "#D49A2A"        
 
-CRIMINAL = "#F35A5A"    # viền / điểm nhấn tội phạm
-CRIMINAL_BG = "#F8C5C3"  # nền thẻ tội phạm
+CRIMINAL = "#F35A5A"    
+CRIMINAL_BG = "#F8C5C3"  
 
-INNOCENT = "#45A568"     # viền / điểm nhấn vô tội
-INNOCENT_BG = "#E5F0E2"  # nền thẻ vô tội
+INNOCENT = "#45A568"     
+INNOCENT_BG = "#E5F0E2"  
 
 PANEL = SURFACE
 UNKNOWN = MUTED
